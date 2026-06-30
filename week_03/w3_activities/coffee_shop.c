@@ -16,15 +16,23 @@
 
 // TODO: Define an enum `coffee_type` that stores the different types of coffees 
 // the shop sells. These are: LATTEE, CAPPUCCINO, ESPRESSO, AMERICANO & MATCHA.
+enum coffee_type {LATTEE, CAPPUCCINO, ESPRESSO, AMERICANO, MATCHA};
 
 // TODO: Define a struct `coffee` that stores 
 // 1. the coffee type (an enum)
 // 2. the number of sugars 
 // 3. the size of a coffee 
+struct coffee {enum coffee_type; sugar; size};
+
+ 
 
 int main(void) {
     // TODO: Initalise a variable for the struct
-
+    struct coffee order;
+    {
+        /* data */
+    };
+    
     printf("Enter coffee type (0: LATTE, 1: CAPPUCCINO, 2: ESPRESSO, \
             3: AMERICANO, 4: MATCHA): ");
     
