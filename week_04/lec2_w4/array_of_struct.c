@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+#define SIZE 5
 struct student_record {
     int age;
     double WAM;
@@ -17,11 +17,26 @@ void print_student(struct student_record student_to_print) {
 int main(void) {
 
     // Create a single student record named student_1
-    struct student_record student_1;
-    student_1.age = 25;
-    student_1.WAM = 80;
-    student_1.absences = 0;
+    // struct student_record student_1;
 
-    print_student(student_1);
+    // array of structs
+    // array it's type name size
+    struct student_record student[SIZE] = {};
+
+    int i = 0;
+    while (i < SIZE) {
+        student[i].age = 25;
+        student[i].WAM = 80;
+        student[i].absences = 0;
+        i++;
+    }
+
+    i = 0;
+    while (i < SIZE) {
+        print_student(student[i]);
+        // we pass each individual structs to print function.
+        i++;
+    }
+
     return 0;
 }

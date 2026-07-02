@@ -13,3 +13,10 @@
     - They are homogenous, so can only store the same type.
 
 - Can we have an array for structs? Yes we can.
+
+### Array of Arrays 2D arrays
+<type> <idenifier> [<rows>]
+    [<cols>];
+
+int my_grid[5] [5];
+my_grid[2] [3];
