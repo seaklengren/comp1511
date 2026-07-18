@@ -40,3 +40,22 @@ int main(void) {
 
     return 0;
 }
+
+/*
+output: 
+Student has a 80.000000 WAM
+Student was absent 0 times
+
+
+Printing student
+Student is 25 years old 
+Student has a 80.000000 WAM
+Student was absent 0 times
+
+
+Printing student
+Student is 25 years old 
+Student has a 80.000000 WAM
+Student was absent 0 times
+
+*/

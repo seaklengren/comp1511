@@ -1,0 +1,2 @@
+Keyboard Note: 
+CTRL + F4--> close the current file open in vs code.
