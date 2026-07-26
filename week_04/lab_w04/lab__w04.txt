@@ -1,0 +1,15 @@
+Lab objective:
+- using arrays
+- using struct arrays
+- creating functions
+- using while loops for repetition
+
+Excercise to completed
+- devowel
+- print_pi_style
+- scanning_into_array_style
+- points
+- savings_analysis
+- cs_calculator
+- detective
+- rewrite_letters
