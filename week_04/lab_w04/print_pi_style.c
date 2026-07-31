@@ -24,5 +24,14 @@ void print_pi_style(int num_digits) {
     // DO NOT CHANGE THIS LINE
     int pi[MAX_DIGITS] = {3, 1, 4, 1, 5, 9, 2, 6, 5, 3};
     // TODO: Finish this function below
+    int i = 0;
+    while(i < num_digits) {
+        printf("%d", pi[i]);
 
+        if (i == 0) {
+            printf(".");
+        }
+        i++;
+    }
+    printf("\n");
 }
