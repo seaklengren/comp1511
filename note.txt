@@ -1,3 +1,4 @@
 Keyboard Note: 
 - CTRL + F4--> close the current file open in vs code.
 - Shift + Tape--> backspace
+- where --> command line
